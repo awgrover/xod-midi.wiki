@@ -2,6 +2,8 @@
 
 These don't actually work. They are just for design ideas, I just built dumy "patches".
 
+In each example, look at the "main". The other "patches" are the mockups for the midi library nodes.
+
 # Notes
 
 * I suspect performance is going to be a problem. XOD runs slow! MIDI stuff needs to react pretty quick to a message, and compute fast between messages (1 byte of midi takes about 300microseconds). Arduino serial output is buffered, so we can compute while a byte is being sent.
